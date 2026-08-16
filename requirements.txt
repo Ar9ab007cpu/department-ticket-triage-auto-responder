@@ -1,0 +1,7 @@
+python-dotenv
+openai
+pydantic   
+groq
+python-dotenv       # recommended for schema enforcement / validation
+# scikit-learn    # optional, for the confusion matrix in evaluate.py
+# 'json' and 're' are stdlib — you'll want re for PII redaction
